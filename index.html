@@ -178,6 +178,14 @@
         .cart-toggle svg { fill: none; stroke: currentColor; stroke-width: 2; }
 
         /* ---------- En-tête ---------- */
+        /* Offre des fêtes : bandeau doré au-dessus de l'en-tête, prix barrés sur les fiches. */
+        .fete-banner { background: var(--accent); color: var(--on-accent); }
+        .fete-inner { display: flex; align-items: center; justify-content: center; gap: 8px 20px; padding-top: 9px; padding-bottom: 9px; text-align: center; }
+        .fete-banner p { font-size: 0.9rem; line-height: 1.4; }
+        .fete-banner strong { font-weight: 700; }
+        .fete-link { flex-shrink: 0; color: inherit; font-weight: 600; font-size: 0.88rem; text-underline-offset: 3px; }
+        .price-old { font-weight: 400; font-size: 0.82em; color: var(--muted); margin-right: 2px; }
+        .quick-promo { margin-top: 6px; font-size: 0.88rem; color: var(--gold-text); }
         .site-header { position: sticky; top: 0; z-index: 50; background: var(--brand); color: var(--on-brand); }
         .header-row { height: var(--header-h); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
         .wordmark { text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
@@ -266,7 +274,7 @@
         .card-ref { font-size: 0.78rem; font-weight: 600; color: var(--gold-text); font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
         .card-title { font-family: var(--serif); font-weight: 500; font-size: 1.05rem; line-height: 1.3; margin-top: 2px; }
         .card-title button { text-align: left; }
-        .card-row { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-top: 4px; }
+        .card-row { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 2px 8px; margin-top: 4px; }
         .card-meta { font-size: 0.84rem; color: var(--muted); }
         .card-price { font-weight: 600; font-size: 0.96rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
         .card-actions { display: grid; grid-template-columns: minmax(0, 1fr) 40px; gap: 8px; margin-top: 12px; }
@@ -372,6 +380,8 @@
 
         /* Abonnement aux nouveautés */
         .news { display: flex; align-items: center; justify-content: space-between; gap: 20px 32px; flex-wrap: wrap; margin-top: 56px; padding: 24px 28px; border: 1px solid var(--line); border-left: 3px solid var(--gold); border-radius: var(--r-md); background: var(--surface); }
+        .stay { padding-top: 0; }
+        .stay .news { margin-top: 0; }
         .news h2 { font-family: var(--serif); font-weight: 600; font-size: 1.15rem; }
         .news p { color: var(--muted); font-size: 0.94rem; margin-top: 4px; }
 
@@ -495,6 +505,8 @@
         @media (max-width: 640px) {
             :root { --header-h: 56px; }
             body { font-size: 15.5px; }
+            .fete-inner { justify-content: space-between; text-align: left; gap: 12px; }
+            .fete-banner p { font-size: .82rem; }
             .wordmark-name { font-size: 1.2rem; letter-spacing: 0.12em; }
             .wordmark-star { width: 22px; height: 22px; }
             .wordmark-sub, .header-link { display: none; }
@@ -564,16 +576,10 @@
             .similar-grid { gap: 8px; }
             body.has-cart .toast { bottom: calc(84px + env(safe-area-inset-bottom)); }
         }
-        /* Téléphone : le catalogue arrive tout de suite après l'ouverture.
-           Ordre : ouverture, packs (en bandeau), catalogue, comment commander, sur mesure, questions. */
+        /* Téléphone : même ordre que sur ordinateur (celui du HTML) :
+           ouverture, catalogue, packs (en bandeau), comment commander, sur mesure, questions, chaîne WhatsApp. */
         @media (max-width: 640px) {
-            main { display: flex; flex-direction: column; }
-            .hero { order: 1; }
-            .packs { order: 2; }
-            #catalogue { order: 3; }
-            .how { order: 4; border-top: 1px solid var(--line); }
-            .custom { order: 5; }
-            .faq { order: 6; }
+            .how { border-top: 1px solid var(--line); }
 
             /* Ouverture compacte : titre, deux boutons côte à côte, pas de vitrine (les motifs sont juste en dessous). */
             .hero { padding: 22px 0 24px; }
@@ -652,7 +658,7 @@
         @media print {
             :root { --bg: #fff; --surface: #fff; --surface-2: #F2EADC; --line: #E4D7C2; --ink: #161412; --muted: #6B6153; --gold-text: #8A6416; }
             body { background: #fff; }
-            .site-header, .hero, .how, .custom, .site-footer, .toolbar, .tabs, .pagination, .card-actions, .mobile-bar, .toast, .wa-fab, .fav-btn, .news, .faq, .packs, .app-card, dialog { display: none !important; }
+            .site-header, .hero, .how, .custom, .site-footer, .toolbar, .tabs, .pagination, .card-actions, .mobile-bar, .toast, .wa-fab, .fav-btn, .news, .stay, .fete-banner, .faq, .packs, .app-card, dialog { display: none !important; }
             .filters { position: static; box-shadow: none; }
             .section { padding: 0; }
             .print-head { display: block !important; margin-bottom: 16px; }
@@ -666,6 +672,13 @@
     </style>
 </head>
 <body>
+    <!-- Offre des fêtes : le texte est rempli par le script, le bandeau n'apparaît que pendant l'offre (voir PROMO). -->
+    <aside class="fete-banner" id="feteBanner" hidden>
+        <div class="wrap fete-inner">
+            <p id="feteText"></p>
+            <a class="fete-link" href="#catalogue" id="feteLink"></a>
+        </div>
+    </aside>
 
     <header class="site-header">
         <div class="wrap header-row">
@@ -677,9 +690,7 @@
             <nav class="header-nav" aria-label="Navigation principale">
                 <a class="header-link" href="#catalogue">Catalogue</a>
                 <a class="header-link" href="#packs" id="packsLink" hidden>Packs</a>
-                <a class="header-link" href="#commander">Comment commander</a>
                 <a class="header-link" href="#sur-mesure">Sur mesure</a>
-                <a class="header-link" href="#faq">Questions</a>
                 <button class="lang-btn" id="langBtn" type="button" lang="en" aria-label="English version">EN</button>
                 <button class="cart-btn" id="cartOpen" type="button" aria-label="Ouvrir le panier">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
@@ -708,47 +719,6 @@
                     <button type="button" data-open="ICS-00006"><img src="images/mini/AFRICAIN%20ART%20MAP.jpg" data-full="images/AFRICAIN%20ART%20MAP.webp" alt="Motif ICONIC 006" width="400" height="711"></button>
                     <button type="button" data-open="ICS-00001"><img src="images/mini/ics-00001.jpg" data-full="images/ics-00001.webp" alt="Motif ICONIC 001" width="400" height="711"></button>
                 </div>
-            </div>
-        </section>
-
-        <section class="section how" id="commander" aria-labelledby="howTitle">
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <h2 class="section-title" id="howTitle">Comment commander</h2>
-                        <p class="section-intro">Le paiement et l'envoi des fichiers se font sur WhatsApp, avec une personne qui vous répond.</p>
-                    </div>
-                </div>
-                <ol class="steps">
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">1</span>
-                        <h3>Choisissez votre motif</h3>
-                        <p>Touchez « Commander » sur un motif, ou rassemblez-en plusieurs dans le panier.</p>
-                    </li>
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">2</span>
-                        <h3>Payez par Wave ou Orange Money</h3>
-                        <p>Sur WhatsApp, nous confirmons le format de votre machine et le numéro de paiement.</p>
-                    </li>
-                    <li class="step">
-                        <span class="step-num" aria-hidden="true">3</span>
-                        <h3>Recevez votre fichier</h3>
-                        <p>Le fichier vous est envoyé sur WhatsApp dès la confirmation du paiement.</p>
-                    </li>
-                </ol>
-                <p class="remise">Remise automatique dans le panier : <strong>10 %</strong> dès 5 motifs, <strong>15 %</strong> dès 10 motifs, <strong>20 %</strong> dès 20 motifs.</p>
-            </div>
-        </section>
-
-        <section class="section packs" id="packs" aria-labelledby="packsTitle" hidden>
-            <div class="wrap">
-                <div class="section-head">
-                    <div>
-                        <h2 class="section-title" id="packsTitle">Packs de motifs</h2>
-                        <p class="section-intro">Plusieurs motifs d'une même catégorie, à prix réduit. Un seul message WhatsApp pour tout commander.</p>
-                    </div>
-                </div>
-                <div class="packs-grid" id="packsGrid"></div>
             </div>
         </section>
 
@@ -786,32 +756,49 @@
                 <p class="result-line" id="resultLine" aria-live="polite"></p>
                 <div class="grid" id="grid" aria-busy="true"></div>
                 <nav class="pagination" id="pagination" aria-label="Pages du catalogue"></nav>
-
-                <aside class="news" aria-labelledby="newsTitle">
-                    <div>
-                        <h2 id="newsTitle">De nouveaux motifs chaque semaine</h2>
-                        <p>Suivez notre chaîne WhatsApp pour voir les nouveautés de la semaine, sans revenir sur le site.</p>
-                    </div>
-                    <a class="btn btn-secondary" href="https://whatsapp.com/channel/0029Vb9DLJiBfxoBMqhTDJ2G" target="_blank" rel="noopener noreferrer" data-news>
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#waPath"/></svg>
-                        Suivre la chaîne WhatsApp
-                    </a>
-                </aside>
-
-                <!-- Affichée seulement sur téléphone Android ou iPhone, tant que l'application n'est pas installée. -->
-                <aside class="app-card" id="appCard" aria-labelledby="appTitle" hidden>
-                    <img src="icon-192.png" alt="" width="56" height="56">
-                    <div class="app-text">
-                        <h2 id="appTitle">L'application ICONIQUES S</h2>
-                        <p id="appAndroid" hidden>Le catalogue sur votre écran d'accueil, même avec une connexion faible. Android vous demandera d'autoriser l'installation : touchez « Paramètres », puis « Autoriser ».</p>
-                        <p id="appIos" hidden>Dans Safari, touchez <svg class="ios-share" viewBox="0 0 24 24" role="img" aria-label="Partager"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2"/></svg> en bas de l'écran, puis « Sur l'écran d'accueil ». L'icône ICONIQUES S apparaît avec vos applications.</p>
-                    </div>
-                    <a class="btn btn-primary" id="apkBtn" href="app/iconiques-s.apk" download hidden>Télécharger pour Android</a>
-                    <button class="app-close" type="button" id="appClose" aria-label="Masquer">×</button>
-                </aside>
             </div>
         </section>
 
+        <section class="section packs" id="packs" aria-labelledby="packsTitle" hidden>
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title" id="packsTitle">Packs de motifs</h2>
+                        <p class="section-intro">Plusieurs motifs d'une même catégorie, à prix réduit. Un seul message WhatsApp pour tout commander.</p>
+                    </div>
+                </div>
+                <div class="packs-grid" id="packsGrid"></div>
+            </div>
+        </section>
+
+        <section class="section how" id="commander" aria-labelledby="howTitle">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <h2 class="section-title" id="howTitle">Comment commander</h2>
+                        <p class="section-intro">Le paiement et l'envoi des fichiers se font sur WhatsApp, avec une personne qui vous répond.</p>
+                    </div>
+                </div>
+                <ol class="steps">
+                    <li class="step">
+                        <span class="step-num" aria-hidden="true">1</span>
+                        <h3>Choisissez votre motif</h3>
+                        <p>Touchez « Commander » sur un motif, ou rassemblez-en plusieurs dans le panier.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num" aria-hidden="true">2</span>
+                        <h3>Payez par Wave ou Orange Money</h3>
+                        <p>Sur WhatsApp, nous confirmons le format de votre machine et le numéro de paiement.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-num" aria-hidden="true">3</span>
+                        <h3>Recevez votre fichier</h3>
+                        <p>Le fichier vous est envoyé sur WhatsApp dès la confirmation du paiement.</p>
+                    </li>
+                </ol>
+                <p class="remise" id="remiseText">Remise automatique dans le panier : <strong>10 %</strong> dès 5 motifs, <strong>15 %</strong> dès 10 motifs, <strong>20 %</strong> dès 20 motifs.</p>
+            </div>
+        </section>
         <section class="section custom" id="sur-mesure" aria-labelledby="customTitle">
             <div class="wrap custom-inner">
                 <div>
@@ -847,7 +834,7 @@
                     </details>
                     <details>
                         <summary>Combien coûte un motif ? Y a-t-il des remises ?</summary>
-                        <p>Les motifs coûtent de <span id="faqMin">1 000 FCFA</span> à <span id="faqMax">5 000 FCFA</span>. Dans le panier, la remise est automatique : 10 % dès 5 motifs, 15 % dès 10 motifs, 20 % dès 20 motifs. Les packs sont proposés à un prix encore plus bas.</p>
+                        <p id="faqDiscountText">Les motifs coûtent de <span id="faqMin">1 000 FCFA</span> à <span id="faqMax">5 000 FCFA</span><span id="faqTiers">. Dans le panier, la remise est automatique : 10 % dès 5 motifs, 15 % dès 10 motifs, 20 % dès 20 motifs. Les packs sont proposés à un prix encore plus bas.</span></p>
                     </details>
                     <details>
                         <summary>Pouvez-vous numériser un modèle qui n'est pas dans le catalogue ?</summary>
@@ -858,6 +845,33 @@
                         <p>Oui, les fichiers sont envoyés sur WhatsApp, où que vous soyez. Écrivez-nous pour convenir du moyen de paiement.</p>
                     </details>
                 </div>
+            </div>
+        </section>
+
+        <section class="section stay" aria-label="Rester informé">
+            <div class="wrap">
+                <aside class="news" aria-labelledby="newsTitle">
+                    <div>
+                        <h2 id="newsTitle">De nouveaux motifs chaque semaine</h2>
+                        <p>Suivez notre chaîne WhatsApp pour voir les nouveautés de la semaine, sans revenir sur le site.</p>
+                    </div>
+                    <a class="btn btn-secondary" href="https://whatsapp.com/channel/0029Vb9DLJiBfxoBMqhTDJ2G" target="_blank" rel="noopener noreferrer" data-news>
+                        <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#waPath"/></svg>
+                        Suivre la chaîne WhatsApp
+                    </a>
+                </aside>
+
+                <!-- Affichée seulement sur téléphone Android ou iPhone, tant que l'application n'est pas installée. -->
+                <aside class="app-card" id="appCard" aria-labelledby="appTitle" hidden>
+                    <img src="icon-192.png" alt="" width="56" height="56">
+                    <div class="app-text">
+                        <h2 id="appTitle">L'application ICONIQUES S</h2>
+                        <p id="appAndroid" hidden>Le catalogue sur votre écran d'accueil, même avec une connexion faible. Android vous demandera d'autoriser l'installation : touchez « Paramètres », puis « Autoriser ».</p>
+                        <p id="appIos" hidden>Dans Safari, touchez <svg class="ios-share" viewBox="0 0 24 24" role="img" aria-label="Partager"><path d="M12 3v12M7.5 7.5 12 3l4.5 4.5"/><path d="M8 10H6a1 1 0 0 0-1 1v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9a1 1 0 0 0-1-1h-2"/></svg> en bas de l'écran, puis « Sur l'écran d'accueil ». L'icône ICONIQUES S apparaît avec vos applications.</p>
+                    </div>
+                    <a class="btn btn-primary" id="apkBtn" href="app/iconiques-s.apk" download hidden>Télécharger pour Android</a>
+                    <button class="app-close" type="button" id="appClose" aria-label="Masquer">×</button>
+                </aside>
             </div>
         </section>
     </main>
@@ -895,6 +909,7 @@
                     <h2>Informations</h2>
                     <ul>
                         <li><a href="#commander">Comment commander</a></li>
+                        <li><a href="#faq">Questions fréquentes</a></li>
                         <li>
                             <details>
                                 <summary>Conditions de vente</summary>
@@ -1008,7 +1023,25 @@
             { id: 'modeles-dames', label: 'Modèles dames', en: "Women's designs" },
             { id: 'motifs-divers', label: 'Motifs divers', en: 'Other designs' }
         ];
-        var DISCOUNTS = [ { min: 20, rate: 0.20 }, { min: 10, rate: 0.15 }, { min: 5, rate: 0.10 } ];
+        /* ================= Offre des fêtes =================
+           Active toute seule du 8 au 24 décembre 2026 inclus (date de l'appareil du visiteur).
+           Pour la voir avant : ajouter ?promo=apercu à l'adresse du site.
+           Seuls les motifs à l'unité sont concernés : les packs gardent leur prix habituel.
+           Pour une prochaine promo : changer les dates et les paliers ici, rien d'autre. */
+        var PROMO = {
+            debut: '2026-12-08',
+            fin: '2026-12-24',
+            paliers: [ { min: 20, rate: 0.25 }, { min: 10, rate: 0.20 }, { min: 5, rate: 0.15 }, { min: 1, rate: 0.10 } ]
+        };
+        var promoOn = (function () {
+            if (/[?&]promo=apercu\b/.test(location.search)) return true;
+            var d = new Date();
+            var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+            return today >= PROMO.debut && today <= PROMO.fin;
+        })();
+        var DISCOUNTS = promoOn ? PROMO.paliers : [ { min: 20, rate: 0.20 }, { min: 10, rate: 0.15 }, { min: 5, rate: 0.10 } ];
+        // Remise dès 1 motif pendant l'offre : c'est elle qui donne le prix barré des fiches.
+        var UNIT_RATE = promoOn ? (PROMO.paliers.find(function (x) { return x.min === 1; }) || { rate: 0 }).rate : 0;
         var WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#waPath"/></svg>';
         var HEART_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.4 7.9 3.6 4.5 7 4.5c2 0 3.4 1.1 5 3 1.6-1.9 3-3 5-3 3.4 0 5.6 3.4 4.3 6.8-1.8 4.6-9.3 9.2-9.3 9.2Z"/></svg>';
         var CART_ICONS ='<svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>' +
@@ -1031,6 +1064,11 @@
             });
         }
         function money(n) { return Math.round(n).toLocaleString(L('fr-FR', 'en-US')) + ' FCFA'; }
+        // Prix d'un motif seul, avec l'offre des fêtes s'il y en a une.
+        function unitPrice(p) { return Math.round(p * (1 - UNIT_RATE)); }
+        function priceHtml(p) { return UNIT_RATE ? '<s class="price-old">' + money(p) + '</s> ' + money(unitPrice(p)) : money(p); }
+        function discountName(rate) { return (promoOn ? L('Offre des fêtes −', 'Holiday offer −') : L('Remise ', 'Discount ')) + pct(rate); }
+        function promoEnd() { return new Date(PROMO.fin + 'T12:00:00').toLocaleDateString(L('fr-FR', 'en-GB'), { day: 'numeric', month: 'long' }); }
         function imgSrc(path) { return encodeURI(path || ''); }
         // Images recadrées par generer-vignettes.ps1 : images/mini/NOM.jpg pour les listes,
         // images/hd/NOM.jpg pour l'aperçu et le zoom. L'original sert de secours si elles manquent.
@@ -1222,11 +1260,14 @@
         function motifCount() { return cart.reduce(function (s, i) { var p = i.pack && findPack(i.ref.slice(5)); return s + (p ? p.refs.length : 1); }, 0); }
         function subtotal() { return cart.reduce(function (s, i) { return s + i.prixNum; }, 0); }
         // La remise du panier porte sur les motifs choisis un par un ; les packs ont déjà leur prix réduit.
-        function discountRate() { var n = singles().length; var d = DISCOUNTS.find(function (x) { return n >= x.min; }); return d ? d.rate : 0; }
-        function discountAmount() { return singles().reduce(function (s, i) { return s + i.prixNum; }, 0) * discountRate(); }
+        // Les packs gardent leur prix spécial et ne se cumulent pas avec les remises par quantité.
+        function discountCount() { return singles().length; }
+        function discountBase() { return singles().reduce(function (s, i) { return s + i.prixNum; }, 0); }
+        function discountRate() { var d = DISCOUNTS.find(function (x) { return discountCount() >= x.min; }); return d ? d.rate : 0; }
+        function discountAmount() { return discountBase() * discountRate(); }
         function total() { return subtotal() - discountAmount(); }
         function nextDiscount() {
-            var n = singles().length;
+            var n = discountCount();
             var tiers = DISCOUNTS.slice().reverse();
             return tiers.find(function (x) { return n < x.min; }) || null;
         }
@@ -1301,14 +1342,14 @@
             $('subtotal').textContent = money(subtotal());
             var rate = discountRate();
             $('discountRow').hidden = rate === 0;
-            $('discountLabel').textContent = L('Remise ', 'Discount ') + pct(rate);
+            $('discountLabel').textContent = discountName(rate);
             $('discountAmount').textContent = '− ' + money(discountAmount());
             $('total').textContent = money(total());
             var next = nextDiscount();
             var packNote = cart.length > singles().length ? L(' (hors packs)', ' (packs not included)') : '';
             $('discountHint').textContent = next
-                ? L('Ajoutez ' + motifsN(next.min - singles().length) + ' pour obtenir ' + pct(next.rate) + ' de remise' + packNote + '.',
-                    'Add ' + motifsN(next.min - singles().length) + ' to get ' + pct(next.rate) + ' off' + packNote + '.')
+                ? L('Ajoutez ' + motifsN(next.min - discountCount()) + ' pour obtenir ' + pct(next.rate) + ' de remise' + packNote + '.',
+                    'Add ' + motifsN(next.min - discountCount()) + ' to get ' + pct(next.rate) + ' off' + packNote + '.')
                 : L('Vous bénéficiez de la remise maximale.', 'You get the maximum discount.');
         }
 
@@ -1322,7 +1363,7 @@
             var rate = discountRate();
             var msg = L('Bonjour ICONIQUES S, je souhaite commander ces motifs :', 'Hello ICONIQUES S, I would like to order these designs:') + '\n\n' + lines.join('\n') + '\n\n' +
                 L('Sous-total : ', 'Subtotal: ') + money(subtotal()) + '\n' +
-                (rate ? L('Remise ', 'Discount ') + pct(rate) + ' : − ' + money(discountAmount()) + '\n' : '') +
+                (rate ? discountName(rate) + L(' : − ', ': − ') + money(discountAmount()) + '\n' : '') +
                 L('Total : ', 'Total: ') + money(total()) + '\n\n' +
                 L('Merci de me confirmer le format pour ma machine et le paiement.', 'Please confirm the file format for my machine and how to pay.');
             track('commande-panier-' + motifCount() + '-motifs');
@@ -1334,8 +1375,10 @@
             if (!m) return;
             track('commander-' + m.ref);
             openWhatsApp(L('Bonjour ICONIQUES S, je souhaite commander ce motif :', 'Hello ICONIQUES S, I would like to order this design:') +
-                '\n\n• ' + m.ref + ' « ' + m.title.trim() + ' » : ' + money(m.prixNum) +
-                '\n' + shareLink(m.ref) + '\n\n' + L('Merci de me confirmer le format pour ma machine et le paiement.', 'Please confirm the file format for my machine and how to pay.'));
+                '\n\n• ' + m.ref + ' « ' + m.title.trim() + ' » : ' + money(unitPrice(m.prixNum)) +
+                (UNIT_RATE ? L(' (offre des fêtes, au lieu de ', ' (holiday offer, instead of ') + money(m.prixNum) + ')' : '') +
+                '\n' + shareLink(m.ref) +
+                '\n\n' + L('Merci de me confirmer le format pour ma machine et le paiement.', 'Please confirm the file format for my machine and how to pay.'));
         }
 
         function shareMotif(ref) {
@@ -1373,7 +1416,7 @@
                 '<p>' + L('Récapitulatif de commande du ', 'Order summary, ') + date + '</p>' +
                 '<table><thead><tr><th>' + L('Référence', 'Reference') + '</th><th>' + L('Motif', 'Design') + '</th><th class="r">' + L('Prix', 'Price') + '</th></tr></thead><tbody>' + rows + '</tbody>' +
                 '<tbody><tr class="tot"><td></td><td>' + L('Sous-total', 'Subtotal') + ' (' + motifsN(motifCount()) + ')</td><td class="r">' + money(subtotal()) + '</td></tr>' +
-                (rate ? '<tr class="tot"><td></td><td>' + L('Remise ', 'Discount ') + pct(rate) + '</td><td class="r">− ' + money(discountAmount()) + '</td></tr>' : '') +
+                (rate ? '<tr class="tot"><td></td><td>' + esc(discountName(rate)) + '</td><td class="r">− ' + money(discountAmount()) + '</td></tr>' : '') +
                 '<tr class="tot grand"><td></td><td>Total</td><td class="r">' + money(total()) + '</td></tr></tbody></table>' +
                 L('<ol><li>Envoyez ce récapitulatif sur WhatsApp au +226 77 95 67 81.</li><li>Payez par Wave ou Orange Money au numéro que nous vous indiquons.</li><li>Recevez vos fichiers directement sur WhatsApp.</li></ol>',
                   '<ol><li>Send this summary on WhatsApp to +226 77 95 67 81.</li><li>Pay using the payment method we agree on with you.</li><li>Receive your files directly on WhatsApp.</li></ol>') +
@@ -1429,7 +1472,7 @@
                 '<div class="card-info">' +
                     '<p class="card-ref">' + esc(m.ref) + '</p>' +
                     '<h3 class="card-title"><button type="button" data-open="' + esc(m.ref) + '">' + t + '</button></h3>' +
-                    '<div class="card-row"><span class="card-meta">' + esc(colors) + '</span><span class="card-price">' + money(m.prixNum) + '</span></div>' +
+                    '<div class="card-row"><span class="card-meta">' + esc(colors) + '</span><span class="card-price">' + priceHtml(m.prixNum) + '</span></div>' +
                 '</div>' +
                 '<div class="card-actions">' +
                     '<button class="btn btn-primary btn-sm" type="button" data-order="' + esc(m.ref) + '" aria-label="' + L('Commander ' + t + ' sur WhatsApp', 'Order ' + t + ' on WhatsApp') + '">' + WA_ICON + '<span>' + L('Commander', 'Order') + '</span></button>' +
@@ -1549,7 +1592,8 @@
                 '<div class="quick-body">' +
                     '<p class="card-ref">' + esc(m.ref) + '</p>' +
                     '<h2 class="quick-title" id="quickTitle">' + t + '</h2>' +
-                    '<p class="quick-price">' + money(m.prixNum) + '</p>' +
+                    '<p class="quick-price">' + priceHtml(m.prixNum) + '</p>' +
+                    (UNIT_RATE ? '<p class="quick-promo">' + L('Offre des fêtes jusqu\'au ' + promoEnd() + ' : jusqu\'à −', 'Holiday offer until ' + promoEnd() + ': up to −') + pct(PROMO.paliers[0].rate) + L(' avec plusieurs motifs dans le panier.', ' with several designs in your cart.') + '</p>' : '') +
                     '<dl class="specs">' +
                         '<div><dt>' + L('Catégorie', 'Category') + '</dt><dd>' + esc(catLabel(m.cat) || '—') + '</dd></div>' +
                         '<div><dt>' + L('Couleurs de fil', 'Thread colours') + '</dt><dd>' + esc(m.couleurs || '—') + '</dd></div>' +
@@ -1585,7 +1629,7 @@
                     var t = esc(x.title.trim());
                     return '<button type="button" data-open="' + esc(x.ref) + '" aria-label="' + L('Voir ', 'View ') + t + '">' +
                         thumbTag(x.img, '', ' width="400" height="711"') +
-                        '<span>' + t + '</span><span class="similar-price">' + money(x.prixNum) + '</span></button>';
+                        '<span>' + t + '</span><span class="similar-price">' + money(unitPrice(x.prixNum)) + '</span></button>';
                 }).join('') +
                 '</div></section>';
         }
@@ -1851,6 +1895,7 @@
             'Envoyez-nous une photo du modèle sur WhatsApp. Nous le numérisons pour votre machine et vous indiquons le prix avant de commencer.': 'Send us a photo of the design on WhatsApp. We digitize it for your machine and tell you the price before we start.',
             'Envoyer mon modèle': 'Send my design',
             'Questions fréquentes': 'Frequently asked questions',
+            'Rester informé': 'Stay updated',
             'Comment commander un motif ?': 'How do I order a design?',
             'Touchez « Commander » sous le motif : WhatsApp s\'ouvre avec un message déjà prêt, il suffit de l\'envoyer. Pour plusieurs motifs, ajoutez-les au panier puis touchez « Commander sur WhatsApp ».':
                 'Tap “Order” under the design: WhatsApp opens with a ready-made message, just send it. For several designs, add them to the cart, then tap “Order on WhatsApp”.',
@@ -1918,7 +1963,30 @@
             });
         }
 
+        /* Textes de l'offre des fêtes (bandeau, « Comment commander », FAQ), en français ou en anglais. */
+        function applyPromo() {
+            if (!promoOn) return;
+            var tiers = PROMO.paliers.slice().reverse();
+            var tierText = function (strong) {
+                return tiers.map(function (x) {
+                    var p = '−' + pct(x.rate);
+                    return (strong ? '<strong>' + p + '</strong>' : p) + L(' dès ' + motifsN(x.min), ' from ' + motifsN(x.min));
+                }).join(', ');
+            };
+            var max = '−' + pct(PROMO.paliers[0].rate);
+            $('feteText').innerHTML = '<strong>' + L('Offre des fêtes', 'Holiday offer') + '</strong> ' +
+                L('jusqu\'au ' + promoEnd() + ' : −' + pct(UNIT_RATE) + ' sur chaque motif, jusqu\'à ' + max + ' dès ' + motifsN(PROMO.paliers[0].min) + '.',
+                  'until ' + promoEnd() + ': −' + pct(UNIT_RATE) + ' on every design, up to ' + max + ' from ' + motifsN(PROMO.paliers[0].min) + '.');
+            $('feteLink').textContent = L('Voir les motifs', 'See the designs');
+            $('feteBanner').hidden = false;
+            $('remiseText').innerHTML = L('Offre des fêtes jusqu\'au ' + promoEnd() + ', remise automatique dans le panier : ', 'Holiday offer until ' + promoEnd() + ', automatic discount in the cart: ') +
+                tierText(true) + L('. Les packs gardent leur prix spécial.', '. Packs keep their special price.');
+            $('faqTiers').textContent = L('. Jusqu\'au ' + promoEnd() + ', offre des fêtes automatique dans le panier : ', '. Until ' + promoEnd() + ', holiday offer applied automatically in the cart: ') +
+                tierText(false) + L('. Les packs gardent leur prix spécial.', '. Packs keep their special price.');
+        }
+
         translatePage();
+        applyPromo();
         renderCart();
         init();
         loadStats();

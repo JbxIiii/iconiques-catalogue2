@@ -1753,5 +1753,16 @@
     "img": "images/ics-00172.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00173",
+    "title": "ICONIC 173",
+    "cat": "agbada",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 5000,
+    "img": "images/ics-00173.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

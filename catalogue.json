@@ -1962,5 +1962,16 @@
     "img": "images/ics-00191.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00192",
+    "title": "ICONIC 192",
+    "cat": "agbada",
+    "dims": "",
+    "couleurs": "3",
+    "prixNum": 5000,
+    "img": "images/ics-00192.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

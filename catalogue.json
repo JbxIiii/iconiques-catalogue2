@@ -1940,5 +1940,16 @@
     "img": "images/ics-00189.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00190",
+    "title": "ICONIC 190",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "3",
+    "prixNum": 2500,
+    "img": "images/ics-00190.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

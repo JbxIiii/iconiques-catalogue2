@@ -1863,5 +1863,16 @@
     "img": "images/ics-00182.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00183",
+    "title": "ICONIC 183",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "1",
+    "prixNum": 2000,
+    "img": "images/ics-00183.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

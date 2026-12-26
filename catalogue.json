@@ -2061,5 +2061,16 @@
     "img": "images/ics-00200.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00201",
+    "title": "ICONIC 201",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 2500,
+    "img": "images/ics-00201.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

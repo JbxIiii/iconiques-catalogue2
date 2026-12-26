@@ -1,11 +1,11 @@
-/* Pages individuelles des motifs (créées par generer-pages.ps1). Mêmes couleurs que la page d'accueil. */
+/* Pages individuelles des motifs (créées par generer-pages.ps1). Mêmes couleurs que la page d'accueil et la visionneuse. */
 @font-face { font-family: "Jost"; font-style: normal; font-weight: 300 600; font-display: swap; src: url(/fonts/jost-latin.woff2) format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: "Jost"; font-style: normal; font-weight: 300 600; font-display: swap; src: url(/fonts/jost-latin-ext.woff2) format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
 :root {
-    --bg: #FAF6EF; --surface: #FFFFFF; --surface-2: #F2EADC; --line: #E4D7C2;
-    --ink: #161412; --muted: #6B6153; --brand: #161412; --on-brand: #FAF6EF;
-    --accent: #C9972F; --accent-hover: #B5861F; --on-accent: #161412; --accent-text: #8A6416; --accent-soft: #F3E3BF;
-    --gold: #C9972F; --gold-text: #8A6416;
+    --bg: #F8F3EB; --surface: #FFFFFF; --surface-2: #F2EADC; --line: #EAE1D3;
+    --ink: #463C30; --muted: #6E6356; --brand: #F8F3EB; --on-brand: #463C30; --on-brand-rgb: 70,60,48;
+    --accent: #DDB65C; --accent-hover: #CFA646; --on-accent: #46340F; --accent-text: #7A5A16; --accent-soft: #F1E1BC;
+    --gold: #A37C2C; --gold-text: #7A5A16;
     --serif-display: "Jost", "Segoe UI", system-ui, sans-serif;
     --serif: "Jost", "Segoe UI", system-ui, sans-serif;
     --sans: "Jost", "Segoe UI", system-ui, sans-serif;
@@ -13,10 +13,10 @@
 }
 @media (prefers-color-scheme: dark) {
     :root {
-        --bg: #12110F; --surface: #1B1916; --surface-2: #25221E; --line: #3A342C;
-        --ink: #F3EDE2; --muted: #ADA290; --brand: #1B1916; --on-brand: #F3EDE2;
-        --accent: #E0B04F; --accent-hover: #EBC066; --on-accent: #12110F; --accent-text: #E8C06C; --accent-soft: #3A2F1A;
-        --gold: #E0B04F; --gold-text: #E8C06C;
+        --bg: #26221E; --surface: #37312B; --surface-2: #2F2A25; --line: #4D453B;
+        --ink: #F0E6D6; --muted: #C6BAA9; --brand: #26221E; --on-brand: #F0E6D6; --on-brand-rgb: 240,230,214;
+        --accent: #D6AE5C; --accent-hover: #E0BC70; --on-accent: #2C2008; --accent-text: #E8C985; --accent-soft: #5E4D2C;
+        --gold: #DFB766; --gold-text: #E8C985;
         color-scheme: dark;
     }
 }
@@ -32,7 +32,7 @@ a { color: inherit; }
 .top .wrap { height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: flex; align-items: center; gap: 9px; font-family: var(--serif-display); font-size: 1.25rem; letter-spacing: .14em; text-decoration: none; }
 .brand svg { width: 22px; height: 22px; fill: var(--gold); flex-shrink: 0; }
-.back { font-size: .9rem; font-weight: 600; text-decoration: none; padding: 10px 0; color: rgba(250,246,239,.85); }
+.back { font-size: .9rem; font-weight: 600; text-decoration: none; padding: 10px 0; color: rgba(var(--on-brand-rgb),.85); }
 .back:hover { color: var(--on-brand); text-decoration: underline; text-underline-offset: 3px; }
 
 .motif { display: grid; grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: clamp(28px, 5vw, 64px); padding-top: clamp(24px, 5vw, 56px); padding-bottom: 56px; align-items: start; }

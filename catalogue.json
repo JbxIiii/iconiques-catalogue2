@@ -2006,5 +2006,16 @@
     "img": "images/ics-00195.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00196",
+    "title": "ICONIC 196",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "1",
+    "prixNum": 2000,
+    "img": "images/ics-00196.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

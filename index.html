@@ -621,17 +621,19 @@
             .pack .card-actions { padding-top: 10px; grid-template-columns: minmax(0, 1fr) 40px; gap: 8px; }
             .pack .card-actions .btn { min-height: 40px; border-radius: 20px; padding: 0 10px; font-size: 0.86rem; }
 
-            /* Comment commander : trois étapes dans une carte */
-            .how { background: var(--bg); border: 0; padding: 32px 0 20px; }
+            /* Comment commander : trois étapes côte à côte, le détail est dans les questions fréquentes */
+            .how { background: var(--bg); border: 0; padding: 24px 0 12px; }
+            .how .section-head { margin-bottom: 12px; }
+            .how .section-title { font-size: 1.35rem; }
             .how .section-intro { display: none; }
-            .steps { gap: 0; padding: 4px 16px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); }
+            .steps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; padding: 14px 4px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r-card); }
             .steps::before { display: none; }
-            .step { grid-template-columns: 32px minmax(0, 1fr); gap: 2px 14px; padding: 14px 0; border-bottom: 1px solid var(--line); }
-            .step:last-child { border-bottom: 0; }
-            .step-num { width: 32px; height: 32px; margin: 0; border-width: 1px; font-size: 0.95rem; grid-row: span 2; }
-            .step h3 { font-size: 0.98rem; margin: 4px 0 2px; }
-            .step p { font-size: 0.86rem; }
-            .remise { margin-top: 14px; font-size: 0.86rem; text-align: left; }
+            .step { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 0 8px; text-align: center; }
+            .step + .step { border-left: 1px solid var(--line); }
+            .step-num { width: 28px; height: 28px; margin: 0; border-width: 1px; font-size: 0.85rem; }
+            .step h3 { font-size: 0.8rem; line-height: 1.3; margin: 0; }
+            .step p { display: none; }
+            .remise { margin-top: 10px; font-size: 0.8rem; text-align: left; }
 
             /* Sur mesure : une carte, comme les autres blocs */
             .custom { background: var(--bg); padding: 12px 0 20px; }
@@ -641,11 +643,12 @@
             .custom-inner .btn { width: 100%; min-height: 48px; border-radius: 24px; }
 
             /* Questions fréquentes */
-            .faq { padding: 20px 0 24px; }
-            .faq-inner { gap: 12px; }
+            .faq { padding: 16px 0 20px; }
+            .faq-inner { gap: 8px; }
             .faq .section-title { font-size: 1.35rem; }
-            .faq summary { padding: 14px 0; font-size: 0.95rem; }
-            .faq details p { font-size: 0.9rem; }
+            .faq summary { padding: 10px 0; min-height: 44px; gap: 12px; font-size: 0.88rem; font-weight: 500; line-height: 1.35; }
+            .faq summary::after { font-size: 1.15rem; }
+            .faq details p { padding-bottom: 12px; font-size: 0.85rem; }
 
             /* Chaîne WhatsApp et application */
             .stay { padding: 4px 0 28px; }
@@ -657,10 +660,18 @@
             .app-card #apkBtn { width: 100%; min-height: 46px; border-radius: 23px; }
 
             /* Pied de page */
-            .footer-grid { grid-template-columns: 1fr; gap: 22px; padding: 28px 0 18px; }
-            .footer-brand p { display: none; }
-            .socials { margin-top: 14px; }
-            .footer-bottom { padding: 16px 0 20px; font-size: 0.8rem; }
+            .site-footer { font-size: 0.85rem; }
+            .footer-grid { grid-template-columns: 1fr; gap: 14px; padding: 18px 0 12px; }
+            .footer-brand { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+            .footer-brand .wordmark-name { font-size: 1.1rem; }
+            .footer-brand p, .site-footer .footer-anchor { display: none; }
+            .socials { margin-top: 0; gap: 8px; }
+            .socials a { width: 38px; height: 38px; }
+            .socials svg { width: 16px; height: 16px; }
+            .site-footer h2 { font-size: 0.7rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(var(--on-brand-rgb),.6); margin-bottom: 4px; }
+            .site-footer ul { gap: 0; line-height: 1.85; }
+            .site-footer details p { margin: 2px 0 6px; font-size: 0.82rem; line-height: 1.5; }
+            .footer-bottom { padding: 10px 0 14px; gap: 4px 16px; font-size: 0.76rem; }
 
             /* Panier : une feuille qui monte du bas */
             .drawer { width: 100%; max-width: none; height: 88%; height: 88dvh; margin: auto 0 0; border-radius: 18px 18px 0 0; }
@@ -959,8 +970,8 @@
                 <div>
                     <h2>Informations</h2>
                     <ul>
-                        <li><a href="#commander">Comment commander</a></li>
-                        <li><a href="#faq">Questions fréquentes</a></li>
+                        <li class="footer-anchor"><a href="#commander">Comment commander</a></li>
+                        <li class="footer-anchor"><a href="#faq">Questions fréquentes</a></li>
                         <li>
                             <details>
                                 <summary>Conditions de vente</summary>

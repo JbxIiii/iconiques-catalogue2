@@ -2094,5 +2094,16 @@
     "img": "images/ics-00203.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00204",
+    "title": "ICONIC 204",
+    "cat": "motifs-divers",
+    "dims": "",
+    "couleurs": "3",
+    "prixNum": 3000,
+    "img": "images/ics-00204.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

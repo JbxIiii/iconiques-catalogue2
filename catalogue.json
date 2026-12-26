@@ -1951,5 +1951,16 @@
     "img": "images/ics-00190.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00191",
+    "title": "ICONIC 191",
+    "cat": "motifs-divers",
+    "dims": "",
+    "couleurs": "5",
+    "prixNum": 3000,
+    "img": "images/ics-00191.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

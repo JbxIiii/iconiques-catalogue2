@@ -1786,5 +1786,16 @@
     "img": "images/ics-00175.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00176",
+    "title": "ICONIC 176",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 2500,
+    "img": "images/ics-00176.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

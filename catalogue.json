@@ -1720,5 +1720,16 @@
     "img": "images/ics-00169.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00170",
+    "title": "ICONIC 170",
+    "cat": "trois-pieces",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 2500,
+    "img": "images/ics-00170.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

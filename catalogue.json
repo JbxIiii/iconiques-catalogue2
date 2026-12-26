@@ -1984,5 +1984,16 @@
     "img": "images/ics-00193.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00194",
+    "title": "ICONIC 194",
+    "cat": "trois-pieces",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 3000,
+    "img": "images/ics-00194.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

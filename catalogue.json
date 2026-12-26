@@ -1841,5 +1841,16 @@
     "img": "images/ics-00180.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00181",
+    "title": "ICONIC 181",
+    "cat": "trois-pieces",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 2000,
+    "img": "images/ics-00181.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

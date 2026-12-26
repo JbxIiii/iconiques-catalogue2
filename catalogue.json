@@ -1599,5 +1599,16 @@
     "img": "images/ics-00158.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00159",
+    "title": "ICONIC 159",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "1",
+    "prixNum": 2000,
+    "img": "images/ics-00159.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

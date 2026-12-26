@@ -2028,5 +2028,16 @@
     "img": "images/ics-00197.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00198",
+    "title": "ICONIC 198",
+    "cat": "agbada",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 3000,
+    "img": "images/ics-00198.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

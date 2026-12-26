@@ -1621,5 +1621,16 @@
     "img": "images/ics-00160.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00161",
+    "title": "ICONIC 161",
+    "cat": "trois-pieces",
+    "dims": "",
+    "couleurs": "1",
+    "prixNum": 2500,
+    "img": "images/ics-00161.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

@@ -497,7 +497,7 @@
            TÉLÉPHONE ET TABLETTE ÉTROITE
            Refonte de décembre 2026 : une interface pensée comme une application.
            En-tête fin, catalogue d'abord, recherche et catégories collées en haut,
-           barre de navigation en bas (catalogue, favoris, WhatsApp, panier).
+           barre de navigation en bas (catalogue, favoris, panier).
            L'ordinateur n'est pas concerné par ces règles.
            ========================================================= */
 
@@ -530,7 +530,7 @@
         }
 
         @media (max-width: 640px) {
-            :root { --header-h: 54px; --nav-h: 62px; --r-card: 10px; }
+            :root { --header-h: 48px; --nav-h: 54px; --r-card: 10px; }
             body { font-size: 15.5px; padding-bottom: calc(var(--nav-h) + env(safe-area-inset-bottom)); }
             .section { padding: 36px 0; }
             .section-head { margin-bottom: 16px; }
@@ -545,10 +545,10 @@
             /* En-tête : le nom et la langue. Le panier est dans la barre du bas. */
             .header-row { gap: 10px; }
             .wordmark { gap: 8px; }
-            .wordmark-star { width: 20px; height: 20px; }
-            .wordmark-name { font-size: 1.12rem; letter-spacing: 0.14em; }
+            .wordmark-star { width: 17px; height: 17px; }
+            .wordmark-name { font-size: 1rem; letter-spacing: 0.14em; }
             .wordmark-sub, .header-link, .cart-btn { display: none; }
-            .lang-btn { min-width: 44px; min-height: 36px; padding: 0 10px; border-color: rgba(var(--on-brand-rgb),.3); border-radius: 18px; font-size: 0.76rem; }
+            .lang-btn { min-width: 40px; min-height: 32px; padding: 0 9px; border-color: rgba(var(--on-brand-rgb),.3); border-radius: 16px; font-size: 0.72rem; }
 
             /* Ouverture : courte, avec ce qu'il faut savoir avant d'acheter */
             .hero { padding: 22px 0 20px; }
@@ -564,44 +564,44 @@
             /* Catalogue : recherche, tri et catégories collés sous l'en-tête */
             #catalogue { padding-top: 14px; }
             #catalogue .section-head { display: none; }
-            .filters { margin: 0 calc(var(--gutter) * -1); padding: 10px var(--gutter) 0; box-shadow: 0 10px 14px -14px var(--shadow); }
-            .toolbar { grid-template-columns: minmax(0, 1fr) 44px; gap: 8px; margin-bottom: 0; }
-            .search input { height: 44px; border-radius: 22px; padding-left: 42px; font-size: 16px; }
-            .search svg { left: 15px; }
-            .sort { position: relative; width: 44px; height: 44px; padding: 0; border-radius: 50%; justify-content: center; }
+            .filters { margin: 0 calc(var(--gutter) * -1); padding: 8px var(--gutter) 0; box-shadow: 0 10px 14px -14px var(--shadow); }
+            .toolbar { grid-template-columns: minmax(0, 1fr) 40px; gap: 8px; margin-bottom: 0; }
+            .search input { height: 40px; border-radius: 20px; padding-left: 40px; font-size: 16px; }
+            .search svg { left: 14px; }
+            .sort { position: relative; width: 40px; height: 40px; padding: 0; border-radius: 50%; justify-content: center; }
             .sort label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
-            .sort-ico { display: block; width: 20px; height: 20px; fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
+            .sort-ico { display: block; width: 18px; height: 18px; fill: none; stroke: var(--ink); stroke-width: 1.6; stroke-linecap: round; }
             .sort select { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; font-size: 16px; }
             .sort.is-set { border-color: var(--accent-text); }
             .sort.is-set .sort-ico { stroke: var(--accent-text); }
-            .sort.is-set::after { content: ""; position: absolute; top: 9px; right: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-            .tabs { gap: 8px; border-bottom: 0; margin: 0 calc(var(--gutter) * -1); padding: 10px var(--gutter) 12px; scroll-padding: 0 var(--gutter); }
-            .tab { display: inline-flex; align-items: center; height: 36px; margin: 0; padding: 0 14px; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--ink); font-size: 0.86rem; font-weight: 500; }
+            .sort.is-set::after { content: ""; position: absolute; top: 7px; right: 7px; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
+            .tabs { gap: 8px; border-bottom: 0; margin: 0 calc(var(--gutter) * -1); padding: 8px var(--gutter) 10px; scroll-padding: 0 var(--gutter); }
+            .tab { display: inline-flex; align-items: center; height: 32px; margin: 0; padding: 0 12px; border: 1px solid var(--line); border-radius: 16px; background: var(--surface); color: var(--ink); font-size: 0.82rem; font-weight: 500; }
             .tab[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); font-weight: 600; }
-            .tab-count { margin-left: 6px; font-size: 0.76rem; }
+            .tab-count { margin-left: 5px; font-size: 0.72rem; }
             .tab[aria-pressed="true"] .tab-count { color: inherit; opacity: .75; }
             .result-line { margin: 2px 0 12px; font-size: 0.86rem; }
             .result-line:not(.keep) { display: none; }   /* le nombre est déjà sur la catégorie ; gardé pour une recherche ou un pack */
 
             /* Cartes : l'image d'abord, « + » posé dessus, un seul bouton Commander */
-            .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; margin-top: 6px; }
+            .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 10px; margin-top: 4px; }
             .card-media { border: 0; border-radius: var(--r-card); }
             .tag-new { top: 8px; left: 8px; padding: 3px 9px; border-radius: 10px; font-size: 0.68rem; }
-            .fav-btn { top: 6px; right: 6px; width: 36px; height: 36px; background: rgba(255,255,255,.9); box-shadow: 0 1px 6px rgba(0,0,0,.12); }
-            .fav-btn svg { width: 18px; height: 18px; stroke-width: 1.6; }
-            .cart-bubble { display: flex; position: absolute; right: 8px; bottom: 8px; width: 40px; height: 40px; border-radius: 50%; align-items: center; justify-content: center; background: rgba(255,255,255,.94); color: #463C30; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
-            .cart-bubble svg { width: 20px; height: 20px; stroke-width: 1.8; }
+            .fav-btn { top: 6px; right: 6px; width: 32px; height: 32px; background: rgba(255,255,255,.9); box-shadow: 0 1px 6px rgba(0,0,0,.12); }
+            .fav-btn svg { width: 16px; height: 16px; stroke-width: 1.6; }
+            .cart-bubble { display: flex; position: absolute; right: 6px; bottom: 6px; width: 34px; height: 34px; border-radius: 50%; align-items: center; justify-content: center; background: rgba(255,255,255,.94); color: #463C30; box-shadow: 0 4px 12px rgba(0,0,0,.18); }
+            .cart-bubble svg { width: 18px; height: 18px; stroke-width: 1.8; }
             .cart-bubble[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
-            .card-info { padding: 10px 2px 0; }
+            .card-info { padding: 8px 2px 0; }
             .grid .card-ref { display: none; }      /* le nom ICONIC 001 reprend déjà le numéro */
-            .card-title { font-size: 0.95rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+            .card-title { font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
             .card-row { margin-top: 1px; }
-            .card-meta { font-size: 0.78rem; }
-            .card-price { font-size: 0.9rem; }
-            .card .card-actions { grid-template-columns: 1fr; margin-top: 10px; }
+            .card-meta { font-size: 0.75rem; }
+            .card-price { font-size: 0.86rem; }
+            .card .card-actions { grid-template-columns: 1fr; margin-top: 8px; }
             .card .card-actions .cart-toggle { display: none; }
-            .card .card-actions .btn { min-height: 40px; padding: 0 10px; border-radius: 20px; font-size: 0.86rem; gap: 6px; }
-            .card .card-actions .btn svg { width: 16px; height: 16px; }
+            .card .card-actions .btn { min-height: 34px; padding: 0 10px; border-radius: 17px; font-size: 0.82rem; gap: 6px; }
+            .card .card-actions .btn svg { width: 15px; height: 15px; }
             .pagination { margin-top: 28px; }
             .load-more { min-height: 48px; border-radius: 24px; }
 
@@ -687,15 +687,15 @@
             }
 
             /* Barre de navigation du bas : remplace le bouton WhatsApp flottant et la barre du panier */
-            .tabbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+            .tabbar { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
                 height: calc(var(--nav-h) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
                 background: var(--brand); border-top: 1px solid rgba(var(--on-brand-rgb),.1); }
-            .tabbar-item { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; min-width: 0;
-                color: rgba(var(--on-brand-rgb),.68); text-decoration: none; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.01em; }
-            .tabbar-item svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+            .tabbar-item { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0;
+                color: rgba(var(--on-brand-rgb),.68); text-decoration: none; font-size: 0.66rem; font-weight: 500; letter-spacing: 0.01em; }
+            .tabbar-item svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
             .tabbar-item span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-variant-numeric: tabular-nums; }
             .tabbar-item[aria-current="page"] { color: var(--gold); }
-            .tabbar-badge { position: absolute; top: 7px; left: calc(50% + 5px); min-width: 17px; height: 17px; padding: 0 5px; border-radius: 9px;
+            .tabbar-badge { position: absolute; top: 5px; left: calc(50% + 5px); min-width: 17px; height: 17px; padding: 0 5px; border-radius: 9px;
                 background: var(--accent); color: var(--on-accent); font-size: 0.64rem; font-weight: 700; display: flex; align-items: center; justify-content: center; }
             .wa-fab, .mobile-bar { display: none !important; }
             .toast { bottom: calc(var(--nav-h) + 12px + env(safe-area-inset-bottom)); }
@@ -1053,10 +1053,6 @@
             <span>Favoris</span>
             <span class="tabbar-badge" id="navFavCount" hidden>0</span>
         </button>
-        <a class="tabbar-item" id="navWhatsapp" href="https://wa.me/22677956781" target="_blank" rel="noopener noreferrer">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18.5V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8l-4 2.5Z"/><path d="M9 9.5h6M9 12.5h4"/></svg>
-            <span>WhatsApp</span>
-        </a>
         <button class="tabbar-item" type="button" id="navCart">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg>
             <span id="navCartLabel">Panier</span>
@@ -1814,7 +1810,6 @@
         }
         $('heroWhatsapp').addEventListener('click', function (e) { askQuestion(e, 'accueil'); });
         $('waFab').addEventListener('click', function (e) { askQuestion(e, 'bouton-flottant'); });
-        $('navWhatsapp').addEventListener('click', function (e) { askQuestion(e, 'barre-mobile'); });
 
         // Impression : on affiche toute la sélection en cours, puis on revient à la page.
         $('printCatalogue').addEventListener('click', function () { render({ all: true }); window.print(); });

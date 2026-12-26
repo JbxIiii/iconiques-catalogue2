@@ -2105,5 +2105,16 @@
     "img": "images/ics-00204.webp",
     "draft": false,
     "ajout": "2026-12-26"
+  },
+  {
+    "ref": "ICS-00205",
+    "title": "ICONIC 205",
+    "cat": "tuniques",
+    "dims": "",
+    "couleurs": "2",
+    "prixNum": 3000,
+    "img": "images/ics-00205.webp",
+    "draft": false,
+    "ajout": "2026-12-26"
   }
 ]

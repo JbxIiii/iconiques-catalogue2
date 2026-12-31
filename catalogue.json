@@ -2686,8 +2686,8 @@
     "cat": "trois-pieces",
     "dims": "plastron 150 x 450 mm, frappe 30 x 382 mm, poche 122 x 142 mm",
     "couleurs": "2",
-    "prixNum": 1250,
-    "prixAvant": 2500,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ics-00242.webp",
     "draft": false,
     "ajout": "2026-12-31"
@@ -2698,8 +2698,8 @@
     "cat": "trois-pieces",
     "dims": "plastron 142 x 450 mm, frappe 30 x 382 mm, poche 122 x 142 mm",
     "couleurs": "2",
-    "prixNum": 1250,
-    "prixAvant": 2500,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ics-00243.webp",
     "draft": false,
     "ajout": "2026-12-31"
@@ -2710,8 +2710,8 @@
     "cat": "trois-pieces",
     "dims": "plastron 150 x 450 mm, frappe 30 x 382 mm, poche 122 x 142 mm",
     "couleurs": "2",
-    "prixNum": 1250,
-    "prixAvant": 2500,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ics-00245.webp",
     "draft": false,
     "ajout": "2026-12-31"

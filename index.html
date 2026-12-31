@@ -804,7 +804,6 @@
                         <svg class="sort-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M7 12h10M10 17h4"/></svg>
                         <label for="sortSelect">Trier par</label>
                         <select id="sortSelect">
-                            <option value="default">Par défaut</option>
                             <option value="newest">Nouveautés d'abord</option>
                             <option value="price-asc">Prix croissant</option>
                             <option value="price-desc">Prix décroissant</option>
@@ -1135,7 +1134,7 @@
         /* ================= État ================= */
         var motifs = [];
         var packs = [];
-        var state = { cat: 'all', q: '', sort: 'default', page: 1 };
+        var state = { cat: 'all', q: '', sort: 'newest', page: 1 }; // à l'ouverture : les nouveautés d'abord
         var cart = loadCart();
         var favs = loadFavs();
         var mqMobile = window.matchMedia('(max-width: 640px)');
@@ -1530,7 +1529,7 @@
             if (q) list = list.filter(function (m) { return norm(m.ref).indexOf(q) > -1 || norm(m.title).indexOf(q) > -1; });
             if (state.sort === 'price-asc') list.sort(function (a, b) { return a.prixNum - b.prixNum; });
             else if (state.sort === 'price-desc') list.sort(function (a, b) { return b.prixNum - a.prixNum; });
-            else if (state.sort === 'newest' || (state.sort === 'default' && state.cat === 'nouveau')) list.sort(function (a, b) { return String(b.ajout || '').localeCompare(String(a.ajout || '')) || b.ref.localeCompare(a.ref); }); // à date égale, le dernier ajouté d'abord
+            else if (state.sort === 'newest') list.sort(function (a, b) { return String(b.ajout || '').localeCompare(String(a.ajout || '')) || b.ref.localeCompare(a.ref); }); // à date égale, le dernier ajouté d'abord
             else if (state.sort === 'ref') list.sort(function (a, b) { return a.ref.localeCompare(b.ref); });
             return list;
         }
@@ -1800,7 +1799,7 @@
         });
         $('sortSelect').addEventListener('change', function (e) {
             state.sort = e.target.value; state.page = 1;
-            e.target.parentNode.classList.toggle('is-set', state.sort !== 'default');   // point doré sur l'icône de tri (téléphone)
+            e.target.parentNode.classList.toggle('is-set', state.sort !== 'newest');   // point doré sur l'icône de tri (téléphone)
             render();
         });
 

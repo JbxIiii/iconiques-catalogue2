@@ -5,7 +5,8 @@
     "cat": "tuniques",
     "dims": "120 × 150 mm",
     "couleurs": "2",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ics-00001.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -16,7 +17,8 @@
     "cat": "tuniques",
     "dims": "120 × 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-0002.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -27,7 +29,8 @@
     "cat": "tuniques",
     "dims": "120 × 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-0003.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -38,7 +41,8 @@
     "cat": "tuniques",
     "dims": "120 × 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-0004.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -49,7 +53,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/AFRI OUAT 1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -60,7 +65,8 @@
     "cat": "motifs-divers",
     "dims": "120 x 150 mm",
     "couleurs": "4",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/AFRICAIN ART MAP.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -71,7 +77,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/Design10.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -82,7 +89,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/EMPREINTE DFR.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -93,7 +101,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT BKJ.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -104,7 +113,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT BNHJU.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -115,7 +125,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT DKR T FRAPPE.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -126,7 +137,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT ISS FRAPPE.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -137,7 +149,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT K1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -148,7 +161,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/EMPT SAMOIU GFV.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -159,7 +173,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT SIBI K1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -170,7 +185,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/EMPT SIBI L1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -181,7 +197,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONI K3.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -192,7 +209,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC B1 1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -203,7 +221,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC CHNT FRAPPE.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -214,7 +233,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC EC A1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -225,7 +245,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC FRR.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -236,7 +257,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC HGD.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -247,7 +269,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC K4K.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -258,7 +281,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC KIK 1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -269,7 +293,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC KJUR FRAPPE.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -280,7 +305,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC KK44.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -291,7 +317,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC KLIK PLO.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -302,7 +329,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC KLIKJ KKDK.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -313,7 +341,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC KLKI FRAPPE.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -324,7 +353,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC KLOZI.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -335,7 +365,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC LODP.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -346,7 +377,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC LOI KS 1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -357,7 +389,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC MLOD.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -368,7 +401,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC MLPOCCD 1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -379,7 +413,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC NHJH.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -390,7 +425,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC NJH.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -401,7 +437,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC NN1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -412,7 +449,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC VGA.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -423,7 +461,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC W1 POCHE.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -434,7 +473,8 @@
     "cat": "tuniques",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC X1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -445,7 +485,8 @@
     "cat": "trois-pieces",
     "dims": "120 x 150 mm",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC XX1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -467,7 +508,8 @@
     "cat": "agbada",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -477,7 +519,8 @@
     "cat": "agbada",
     "dims": "120 x 150 mm",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A2.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -486,7 +529,8 @@
     "title": "ICONIC 044",
     "cat": "agbada",
     "couleurs": "4",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A3.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -495,7 +539,8 @@
     "title": "ICONIC 045",
     "cat": "agbada",
     "couleurs": "3",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A4.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -504,7 +549,8 @@
     "title": "ICONIC 046",
     "cat": "agbada",
     "couleurs": "4",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A5.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -513,7 +559,8 @@
     "title": "ICONIC 047",
     "cat": "agbada",
     "couleurs": "1",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A6.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -522,7 +569,8 @@
     "title": "ICONIC 048",
     "cat": "agbada",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A7.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -531,7 +579,8 @@
     "title": "ICONIC 049",
     "cat": "agbada",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A8.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -540,7 +589,8 @@
     "title": "ICONIC 050",
     "cat": "agbada",
     "couleurs": "5",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/AGBADA A9.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -549,7 +599,8 @@
     "title": "ICONIC 051",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -558,7 +609,8 @@
     "title": "ICONIC 052",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A2.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -567,7 +619,8 @@
     "title": "ICONIC 053",
     "cat": "motifs-divers",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC DIVERS A3.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -576,7 +629,8 @@
     "title": "ICONIC 054",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A4.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -585,7 +639,8 @@
     "title": "ICONIC 055",
     "cat": "motifs-divers",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A5.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -594,7 +649,8 @@
     "title": "ICONIC 056",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N1.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -603,7 +659,8 @@
     "title": "ICONIC 057",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N2.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -612,7 +669,8 @@
     "title": "ICONIC 058",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N3.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -621,7 +679,8 @@
     "title": "ICONIC 059",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N4.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -630,7 +689,8 @@
     "title": "ICONIC 060",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N5.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -639,7 +699,8 @@
     "title": "ICONIC 061",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N6.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -648,7 +709,8 @@
     "title": "ICONIC 062",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N7.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -657,7 +719,8 @@
     "title": "ICONIC 129",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ICONIC N8.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -666,7 +729,8 @@
     "title": "ICONIC 063",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N9.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -675,7 +739,8 @@
     "title": "ICONIC 064",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N10.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -684,7 +749,8 @@
     "title": "ICONIC 065",
     "cat": "tuniques",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N11.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -693,7 +759,8 @@
     "title": "ICONIC 066",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N12.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -702,7 +769,8 @@
     "title": "ICONIC 067",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N13.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -711,7 +779,8 @@
     "title": "ICONIC 068",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N14.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -720,7 +789,8 @@
     "title": "ICONIC 069",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N15.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -729,7 +799,8 @@
     "title": "ICONIC 070",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N16.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -738,7 +809,8 @@
     "title": "ICONIC 071",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N17.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -747,7 +819,8 @@
     "title": "ICONIC 072",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N18.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -756,7 +829,8 @@
     "title": "ICONIC 073",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N19.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -765,7 +839,8 @@
     "title": "ICONIC 074",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N20.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -774,7 +849,8 @@
     "title": "ICONIC 075",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC N21.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -783,7 +859,8 @@
     "title": "ICONIC 076",
     "cat": "trois-pieces",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N22.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -792,7 +869,8 @@
     "title": "ICONIC 078",
     "cat": "trois-pieces",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N24.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -802,7 +880,8 @@
     "title": "ICONIC 079",
     "cat": "trois-pieces",
     "couleurs": "2",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC N25.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -811,7 +890,8 @@
     "title": "ICONIC 080",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N26.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -821,7 +901,8 @@
     "title": "ICONIC 081",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N27.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -831,7 +912,8 @@
     "title": "ICONIC 082",
     "cat": "tuniques",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N28.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -840,7 +922,8 @@
     "title": "ICONIC 083",
     "cat": "tuniques",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N30.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -850,7 +933,8 @@
     "title": "ICONIC 084",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N30.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -860,7 +944,8 @@
     "title": "ICONIC 085",
     "cat": "trois-pieces",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N31.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -870,7 +955,8 @@
     "title": "ICONIC 086",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N32.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -880,7 +966,8 @@
     "title": "ICONIC 087",
     "cat": "trois-pieces",
     "couleurs": "2",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N33.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -890,7 +977,8 @@
     "title": "ICONIC 088",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N34.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -900,7 +988,8 @@
     "title": "ICONIC 089",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N35.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -910,7 +999,8 @@
     "title": "ICONIC 090",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N36.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -920,7 +1010,8 @@
     "title": "ICONIC 091",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC N37.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -930,7 +1021,8 @@
     "title": "ICONIC 092",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N38.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -940,7 +1032,8 @@
     "title": "ICONIC 093",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC N39.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -950,7 +1043,8 @@
     "title": "ICONIC 094",
     "cat": "trois-pieces",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N40.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -960,7 +1054,8 @@
     "title": "ICONIC 095",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N41.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -970,7 +1065,8 @@
     "title": "ICONIC 096",
     "cat": "tuniques",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N42.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -980,7 +1076,8 @@
     "title": "ICONIC 097",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N44.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -990,7 +1087,8 @@
     "title": "ICONIC 098",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N45.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1000,7 +1098,8 @@
     "title": "ICONIC 099",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N46.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1010,7 +1109,8 @@
     "title": "ICONIC 100",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N47.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1020,7 +1120,8 @@
     "title": "ICONIC 101",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N48.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1030,7 +1131,8 @@
     "title": "ICONIC 102",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N49.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1040,7 +1142,8 @@
     "title": "ICONIC 103",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N50.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1050,7 +1153,8 @@
     "title": "ICONIC 104",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N51.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1060,7 +1164,8 @@
     "title": "ICONIC 105",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N52.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1070,7 +1175,8 @@
     "title": "ICONIC 106",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N53.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1080,7 +1186,8 @@
     "title": "ICONIC 107",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N54.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1090,7 +1197,8 @@
     "title": "ICONIC 108",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N55.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1100,7 +1208,8 @@
     "title": "ICONIC 109",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N56.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1110,7 +1219,8 @@
     "title": "ICONIC 110",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N57.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1120,7 +1230,8 @@
     "title": "ICONIC 111",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N58.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1130,7 +1241,8 @@
     "title": "ICONIC 112",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC N59.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1140,7 +1252,8 @@
     "title": "ICONIC 113",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ICONIC N60.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1150,7 +1263,8 @@
     "title": "ICONIC 114",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 1500,
+    "prixNum": 1000,
+    "prixAvant": 1500,
     "img": "images/ICONIC N61.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1160,7 +1274,8 @@
     "title": "ICONIC 115",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N62.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1170,7 +1285,8 @@
     "title": "ICONIC 116",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N63.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1180,7 +1296,8 @@
     "title": "ICONIC 117",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N64.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1190,7 +1307,8 @@
     "title": "ICONIC 118",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 4000,
+    "prixNum": 2000,
+    "prixAvant": 4000,
     "img": "images/ICONIC N65.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1200,7 +1318,8 @@
     "title": "ICONIC 119",
     "cat": "trois-pieces",
     "couleurs": "1",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC N66.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1210,7 +1329,8 @@
     "title": "ICONIC 120",
     "cat": "tuniques",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N67.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1220,7 +1340,8 @@
     "title": "ICONIC 121",
     "cat": "tuniques",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N68.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1230,7 +1351,8 @@
     "title": "ICONIC 122",
     "cat": "tuniques",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC N69.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1240,7 +1362,8 @@
     "title": "ICONIC 123",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A6.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1249,7 +1372,8 @@
     "title": "ICONIC 124",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ICONIC DIVERS A7.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1258,7 +1382,8 @@
     "title": "ICONIC 125",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A8.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1267,7 +1392,8 @@
     "title": "ICONIC 126",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A9.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1276,7 +1402,8 @@
     "title": "ICONIC 127",
     "cat": "motifs-divers",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ICONIC DIVERS A10.webp",
     "draft": false,
     "ajout": "2026-09-07"
@@ -1287,7 +1414,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00130.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1298,7 +1426,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00131.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1309,7 +1438,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "4",
-    "prixNum": 3500,
+    "prixNum": 1750,
+    "prixAvant": 3500,
     "img": "images/ics-00132.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1320,7 +1450,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00133.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1331,7 +1462,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00134.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1342,7 +1474,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00135.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1353,7 +1486,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00136.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1364,7 +1498,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00137.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1375,7 +1510,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00138.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1386,7 +1522,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00139.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1397,7 +1534,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00140.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1408,7 +1546,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00141.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1419,7 +1558,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00142.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1430,7 +1570,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00143.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1441,7 +1582,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00144.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1452,7 +1594,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00145.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1463,7 +1606,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00146.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1474,7 +1618,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00147.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1485,7 +1630,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00148.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1496,7 +1642,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00149.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1507,7 +1654,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00150.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1518,7 +1666,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00151.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1529,7 +1678,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00152.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1540,7 +1690,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00153.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1551,7 +1702,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00154.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1562,7 +1714,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00155.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1573,7 +1726,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00156.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1584,7 +1738,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00157.webp",
     "draft": false,
     "ajout": "2026-11-22"
@@ -1595,7 +1750,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00158.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1606,7 +1762,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00159.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1617,7 +1774,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00160.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1628,7 +1786,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00161.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1639,7 +1798,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00162.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1650,7 +1810,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00163.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1661,7 +1822,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00164.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1672,7 +1834,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00165.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1683,7 +1846,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "4",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00166.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1694,7 +1858,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00167.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1705,7 +1870,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00168.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1716,7 +1882,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00169.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1727,7 +1894,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00170.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1738,7 +1906,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "4",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00171.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1749,7 +1918,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00172.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1760,7 +1930,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00173.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1771,7 +1942,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00174.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1782,7 +1954,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00175.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1793,7 +1966,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00176.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1804,7 +1978,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00177.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1815,7 +1990,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00178.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1826,7 +2002,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00179.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1837,7 +2014,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00180.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1848,7 +2026,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00181.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1859,7 +2038,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00182.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1870,7 +2050,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00183.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1881,7 +2062,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00184.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1892,7 +2074,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00185.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1903,7 +2086,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00186.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1914,7 +2098,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00187.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1925,7 +2110,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00188.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1936,7 +2122,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00189.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1947,7 +2134,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00190.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1958,7 +2146,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "5",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00191.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1969,7 +2158,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 5000,
+    "prixNum": 2500,
+    "prixAvant": 5000,
     "img": "images/ics-00192.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1980,7 +2170,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00193.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -1991,7 +2182,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00194.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2002,7 +2194,8 @@
     "cat": "trois-pieces",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00195.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2013,7 +2206,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00196.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2024,7 +2218,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00197.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2035,7 +2230,8 @@
     "cat": "agbada",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00198.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2046,7 +2242,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00199.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2057,7 +2254,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "1",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00200.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2068,7 +2266,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00201.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2079,7 +2278,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2000,
+    "prixNum": 1000,
+    "prixAvant": 2000,
     "img": "images/ics-00202.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2090,7 +2290,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 2500,
+    "prixNum": 1250,
+    "prixAvant": 2500,
     "img": "images/ics-00203.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2101,7 +2302,8 @@
     "cat": "motifs-divers",
     "dims": "",
     "couleurs": "3",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00204.webp",
     "draft": false,
     "ajout": "2026-12-26"
@@ -2112,7 +2314,8 @@
     "cat": "tuniques",
     "dims": "",
     "couleurs": "2",
-    "prixNum": 3000,
+    "prixNum": 1500,
+    "prixAvant": 3000,
     "img": "images/ics-00205.webp",
     "draft": false,
     "ajout": "2026-12-26"

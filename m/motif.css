@@ -41,6 +41,7 @@ a { color: inherit; }
 .ref { font-size: .88rem; font-weight: 600; color: var(--gold-text); letter-spacing: .02em; }
 h1 { font-family: var(--serif-display); font-weight: 300; font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.1; margin-top: 4px; }
 .price { font-size: 1.45rem; font-weight: 600; margin-top: 12px; font-variant-numeric: tabular-nums; }
+.price s { font-weight: 400; font-size: .75em; color: var(--muted); margin-right: 4px; }
 .specs { margin-top: 22px; border-top: 1px solid var(--line); }
 .specs div { display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
 .specs dt { color: var(--muted); }

@@ -20,6 +20,8 @@ $utf8 = New-Object Text.UTF8Encoding $false
 
 function Enc($s) { [Net.WebUtility]::HtmlEncode([string]$s) }
 function Prix($n) { ([double]$n).ToString('N0', $fr) + ' FCFA' }
+# Ancien prix barré, seulement si le motif est en réduction (prixAvant dans catalogue.json).
+function Avant($m) { if ($m.prixAvant -gt $m.prixNum) { "<s>$(Enc (Prix $m.prixAvant))</s> " } else { '' } }
 function Mini($img) { $img -replace '^images/(.+)\.\w+$', 'images/mini/$1.jpg' }
 function Hd($img) { $img -replace '^images/(.+)\.\w+$', 'images/hd/$1.jpg' }
 function Url($path) { ($path -split '/' | ForEach-Object { [Uri]::EscapeDataString($_) }) -join '/' }
@@ -70,6 +72,9 @@ function Apercu($m, $dst) {
     $y += 14
     $null = Texte $dc ($m.ref + '  ·  ' + $CATEGORIES[$m.cat]) 'Segoe UI' ([Windows.FontWeights]::SemiBold) 30 '#E0B04F' $x $y $lw
     $null = Texte $dc (Prix $m.prixNum) 'Segoe UI' ([Windows.FontWeights]::SemiBold) 64 '#FAF6EF' $x 410 $lw
+    if ($m.prixAvant -gt $m.prixNum) {
+        $null = Texte $dc ("$([char]0x2212)" + [math]::Round(100 * (1 - $m.prixNum / $m.prixAvant)) + ' %  ·  au lieu de ' + (Prix $m.prixAvant)) 'Segoe UI' ([Windows.FontWeights]::SemiBold) 28 '#E0B04F' $x 366 $lw
+    }
     $null = Texte $dc 'Commandez sur WhatsApp  ·  iconiquess.com' 'Segoe UI' ([Windows.FontWeights]::Normal) 26 '#ADA290' $x 525 $lw
     $dc.Close()
     Jpeg $dv $W $Hh $dst 85
@@ -122,7 +127,8 @@ function Page($m, $similaires) {
     $couleurs = if ($nbCouleurs -gt 1) { "$nbCouleurs couleurs" } elseif ($nbCouleurs -eq 1) { '1 couleur' } else { '' }
     $url = "$SITE/m/$ref"
     $desc = "Motif de broderie numérisé $titre ($ref), $cat" + $(if ($couleurs) { ", $couleurs de fil" } else { '' }) + ". $prix. Commandez sur WhatsApp et recevez le fichier sur WhatsApp."
-    $wa = "https://wa.me/$WHATSAPP?text=" + [Uri]::EscapeDataString("Bonjour ICONIQUES S, je souhaite commander ce motif :`n`n• $ref « $titre » : $prix`n$url`n`nMerci de me confirmer le format pour ma machine et le paiement.")
+    # ${WHATSAPP} entre accolades : sans elles, PowerShell lit « WHATSAPP?text » comme un seul nom de variable (vide).
+    $wa = "https://wa.me/${WHATSAPP}?text=" +[Uri]::EscapeDataString("Bonjour ICONIQUES S, je souhaite commander ce motif :`n`n• $ref « $titre » : $prix`n$url`n`nMerci de me confirmer le format pour ma machine et le paiement.")
     $hd = '/' + (Url (Hd $m.img))
     $ld = [ordered]@{
         '@context' = 'https://schema.org'; '@type' = 'Product'; name = $titre; sku = $ref; category = $cat
@@ -142,8 +148,8 @@ function Page($m, $similaires) {
     <title>$(Enc $titre) — Motif de broderie $(Enc $cat) | ICONIQUES S</title>
     <meta name="description" content="$(Enc $desc)">
     <link rel="canonical" href="$url">
-    <meta name="theme-color" content="#161412" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#1B1916" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#F8F3EB" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#26221E" media="(prefers-color-scheme: dark)">
     <meta name="color-scheme" content="light dark">
     <meta property="og:type" content="product">
     <meta property="og:locale" content="fr_FR">
@@ -173,7 +179,7 @@ function Page($m, $similaires) {
         <div class="info">
             <p class="ref">$ref</p>
             <h1>$(Enc $titre)</h1>
-            <p class="price">$(Enc $prix)</p>
+            <p class="price">$(Avant $m)$(Enc $prix)</p>
             <dl class="specs">
                 <div><dt>Catégorie</dt><dd>$(Enc $cat)</dd></div>
                 $specCouleurs
@@ -227,3 +233,20 @@ $urls += $motifs | ForEach-Object {
 [IO.File]::WriteAllText((Join-Path $PSScriptRoot 'sitemap.xml'), "<?xml version=""1.0"" encoding=""UTF-8""?>`n<urlset xmlns=""http://www.sitemaps.org/schemas/sitemap/0.9"">`n$($urls -join "`n")`n</urlset>`n", $utf8)
 
 Write-Host "$($motifs.Count) pages de motifs, $nOg image(s) d'aperçu, sitemap mis à jour."
+
+# Contrôle avant publication : chaque page doit avoir un lien WhatsApp avec le numéro, et ses images doivent exister.
+$problemes = @()
+foreach ($m in $motifs) {
+    $html = [IO.File]::ReadAllText((Join-Path $PSScriptRoot "m\$($m.ref).html"))
+    if ($html -notmatch [regex]::Escape("https://wa.me/${WHATSAPP}?text=")) { $problemes += "$($m.ref) : lien « Commander sur WhatsApp » cassé" }
+    foreach ($img in @($m.img, (Hd $m.img), (Mini $m.img), "images/og/$($m.ref).jpg")) {
+        if (-not (Test-Path -LiteralPath (Join-Path $PSScriptRoot $img))) { $problemes += "$($m.ref) : image manquante $img" }
+    }
+}
+if ($problemes.Count) {
+    Write-Host ''
+    Write-Host "NE PAS PUBLIER : $($problemes.Count) problème(s) trouvé(s)." -ForegroundColor Red
+    $problemes | ForEach-Object { Write-Host "  - $_" -ForegroundColor Red }
+    exit 1
+}
+Write-Host 'Contrôle OK : liens WhatsApp et images présents pour tous les motifs.' -ForegroundColor Green

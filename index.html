@@ -975,7 +975,7 @@
                         <li>
                             <details>
                                 <summary>Conditions de vente</summary>
-                                <p>Les motifs sont vendus sous forme de fichiers numériques. Le format adapté à votre machine, le prix et le paiement sont confirmés avec vous sur WhatsApp avant l'envoi. Les remises du panier s'appliquent automatiquement selon le nombre de motifs différents.</p>
+                                <p id="venteText">Les motifs sont vendus sous forme de fichiers numériques. Le format adapté à votre machine, le prix et le paiement sont confirmés avec vous sur WhatsApp avant l'envoi. Les remises du panier s'appliquent automatiquement selon le nombre de motifs différents.</p>
                             </details>
                         </li>
                         <li>
@@ -1098,6 +1098,12 @@
             { id: 'modeles-dames', label: 'Modèles dames', en: "Women's designs" },
             { id: 'motifs-divers', label: 'Motifs divers', en: 'Other designs' }
         ];
+        /* ================= Réduction −50 % =================
+           Les prix réduits sont dans catalogue.json : prixNum = prix à payer, prixAvant = prix barré.
+           SOLDE affiche l'annonce et suspend les remises par quantité, pour qu'aucun motif ne passe sous SOLDE_MIN.
+           Pour arrêter : remettre les anciens prix dans catalogue.json et packs.json, puis SOLDE = 0. */
+        var SOLDE = 50;
+        var SOLDE_MIN = 1000;
         /* ================= Offre des fêtes =================
            Active toute seule du 3 au 24 décembre 2026 inclus (date de l'appareil du visiteur).
            Pour la voir avant : ajouter ?promo=apercu à l'adresse du site.
@@ -1109,12 +1115,13 @@
             paliers: [ { min: 20, rate: 0.25 }, { min: 10, rate: 0.20 }, { min: 5, rate: 0.15 }, { min: 1, rate: 0.10 } ]
         };
         var promoOn = (function () {
+            if (SOLDE) return false;
             if (/[?&]promo=apercu\b/.test(location.search)) return true;
             var d = new Date();
             var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
             return today >= PROMO.debut && today <= PROMO.fin;
         })();
-        var DISCOUNTS = promoOn ? PROMO.paliers : [ { min: 20, rate: 0.20 }, { min: 10, rate: 0.15 }, { min: 5, rate: 0.10 } ];
+        var DISCOUNTS = SOLDE ? [] : promoOn ? PROMO.paliers : [ { min: 20, rate: 0.20 }, { min: 10, rate: 0.15 }, { min: 5, rate: 0.10 } ];
         // Remise dès 1 motif pendant l'offre : c'est elle qui donne le prix barré des fiches.
         var UNIT_RATE = promoOn ? (PROMO.paliers.find(function (x) { return x.min === 1; }) || { rate: 0 }).rate : 0;
         var WA_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#waPath"/></svg>';
@@ -1143,6 +1150,8 @@
         function money(n) { return Math.round(n).toLocaleString(L('fr-FR', 'en-US')) + ' FCFA'; }
         // Prix d'un motif seul, avec l'offre des fêtes s'il y en a une.
         function unitPrice(p) { return Math.round(p * (1 - UNIT_RATE)); }
+        // Prix d'une fiche : l'ancien prix est barré s'il y a une réduction.
+        function motifPrice(m) { return m.prixAvant > m.prixNum ? '<s class="price-old">' + money(m.prixAvant) + '</s> ' + money(m.prixNum) : priceHtml(m.prixNum); }
         function priceHtml(p) { return UNIT_RATE ? '<s class="price-old">' + money(p) + '</s> ' + money(unitPrice(p)) : money(p); }
         function discountName(rate) { return (promoOn ? L('Offre des fêtes −', 'Holiday offer −') : L('Remise ', 'Discount ')) + pct(rate); }
         function promoEnd() { return new Date(PROMO.fin + 'T12:00:00').toLocaleDateString(L('fr-FR', 'en-GB'), { day: 'numeric', month: 'long' }); }
@@ -1429,6 +1438,7 @@
             $('discountHint').textContent = next
                 ? L('Ajoutez ' + motifsN(next.min - discountCount()) + ' pour obtenir ' + pct(next.rate) + ' de remise' + packNote + '.',
                     'Add ' + motifsN(next.min - discountCount()) + ' to get ' + pct(next.rate) + ' off' + packNote + '.')
+                : SOLDE ? L('Les prix affichés sont déjà réduits.', 'Prices shown are already reduced.')
                 : L('Vous bénéficiez de la remise maximale.', 'You get the maximum discount.');
         }
 
@@ -1455,6 +1465,7 @@
             track('commander-' + m.ref);
             openWhatsApp(L('Bonjour ICONIQUES S, je souhaite commander ce motif :', 'Hello ICONIQUES S, I would like to order this design:') +
                 '\n\n• ' + m.ref + ' « ' + m.title.trim() + ' » : ' + money(unitPrice(m.prixNum)) +
+                (m.prixAvant > m.prixNum ? L(' (au lieu de ', ' (instead of ') + money(m.prixAvant) + ')' : '') +
                 (UNIT_RATE ? L(' (offre des fêtes, au lieu de ', ' (holiday offer, instead of ') + money(m.prixNum) + ')' : '') +
                 '\n' + shareLink(m.ref) +
                 '\n\n' + L('Merci de me confirmer le format pour ma machine et le paiement.', 'Please confirm the file format for my machine and how to pay.'));
@@ -1558,7 +1569,7 @@
                 '<div class="card-info">' +
                     '<p class="card-ref">' + esc(m.ref) + '</p>' +
                     '<h3 class="card-title"><button type="button" data-open="' + esc(m.ref) + '">' + t + '</button></h3>' +
-                    '<div class="card-row"><span class="card-meta">' + esc(colors) + '</span><span class="card-price">' + priceHtml(m.prixNum) + '</span></div>' +
+                    '<div class="card-row"><span class="card-meta">' + esc(colors) + '</span><span class="card-price">' + motifPrice(m) + '</span></div>' +
                 '</div>' +
                 '<div class="card-actions">' +
                     '<button class="btn btn-primary btn-sm" type="button" data-order="' + esc(m.ref) + '" aria-label="' + L('Commander ' + t + ' sur WhatsApp', 'Order ' + t + ' on WhatsApp') + '">' + WA_ICON + '<span>' + L('Commander', 'Order') + '</span></button>' +
@@ -1678,7 +1689,7 @@
                 '<div class="quick-body">' +
                     '<p class="card-ref">' + esc(m.ref) + '</p>' +
                     '<h2 class="quick-title" id="quickTitle">' + t + '</h2>' +
-                    '<p class="quick-price">' + priceHtml(m.prixNum) + '</p>' +
+                    '<p class="quick-price">' + motifPrice(m) + '</p>' +
                     (UNIT_RATE ? '<p class="quick-promo">' + L('Offre des fêtes jusqu\'au ' + promoEnd() + ' : jusqu\'à −', 'Holiday offer until ' + promoEnd() + ': up to −') + pct(PROMO.paliers[0].rate) + L(' avec plusieurs motifs dans le panier.', ' with several designs in your cart.') + '</p>' : '') +
                     '<dl class="specs">' +
                         '<div><dt>' + L('Catégorie', 'Category') + '</dt><dd>' + esc(catLabel(m.cat) || '—') + '</dd></div>' +
@@ -2067,6 +2078,16 @@
         }
 
         /* Textes de l'offre des fêtes (bandeau, « Comment commander », FAQ), en français ou en anglais. */
+        function applySolde() {
+            if (!SOLDE) return;
+            var p = '−' + pct(SOLDE / 100), min = money(SOLDE_MIN);
+            $('feteText').innerHTML = '<strong>' + L(p + ' sur les motifs', p + ' on designs') + '</strong> ' + L('(prix minimum ' + min + ')', '(minimum price ' + min + ')');
+            $('feteLink').textContent = L('Voir les motifs', 'See the designs');
+            $('feteBanner').hidden = false;
+            $('remiseText').innerHTML = '<strong>' + p + '</strong> ' + L('sur les motifs, avec un prix minimum de ' + min + ' par motif. La réduction est déjà comprise dans les prix affichés.', 'on designs, with a minimum price of ' + min + ' per design. The discount is already included in the prices shown.');
+            $('faqTiers').textContent = L('. Ces prix comprennent déjà la réduction de ' + pct(SOLDE / 100) + ' (prix minimum ' + min + '). Elle remplace les remises par quantité.', '. These prices already include the ' + pct(SOLDE / 100) + ' discount (minimum price ' + min + '). It replaces quantity discounts.');
+            $('venteText').textContent = L('Les motifs sont vendus sous forme de fichiers numériques. Le format adapté à votre machine, le prix et le paiement sont confirmés avec vous sur WhatsApp avant l\'envoi.', 'Designs are sold as digital files. The format for your machine, the price and the payment are confirmed with you on WhatsApp before sending.');
+        }
         function applyPromo() {
             if (!promoOn) return;
             var tiers = PROMO.paliers.slice().reverse();
@@ -2089,6 +2110,7 @@
         }
 
         translatePage();
+        applySolde();
         applyPromo();
         renderCart();
         init();

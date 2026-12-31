@@ -1530,7 +1530,7 @@
             if (q) list = list.filter(function (m) { return norm(m.ref).indexOf(q) > -1 || norm(m.title).indexOf(q) > -1; });
             if (state.sort === 'price-asc') list.sort(function (a, b) { return a.prixNum - b.prixNum; });
             else if (state.sort === 'price-desc') list.sort(function (a, b) { return b.prixNum - a.prixNum; });
-            else if (state.sort === 'newest') list.sort(function (a, b) { return String(b.ajout || '').localeCompare(String(a.ajout || '')); });
+            else if (state.sort === 'newest' || (state.sort === 'default' && state.cat === 'nouveau')) list.sort(function (a, b) { return String(b.ajout || '').localeCompare(String(a.ajout || '')) || b.ref.localeCompare(a.ref); }); // à date égale, le dernier ajouté d'abord
             else if (state.sort === 'ref') list.sort(function (a, b) { return a.ref.localeCompare(b.ref); });
             return list;
         }

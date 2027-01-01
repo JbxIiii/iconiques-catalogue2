@@ -3423,5 +3423,17 @@
     "img": "images/ics-00355.webp",
     "draft": false,
     "ajout": "2026-12-31"
+  },
+  {
+    "ref": "ICS-00356",
+    "title": "ICONIC 356",
+    "cat": "trois-pieces",
+    "dims": "plastron 102 x 450 mm, frappe 30 x 350 mm, poche 122 x 142 mm, poche 162 x 182 mm",
+    "couleurs": "2",
+    "prixNum": 2000,
+    "prixAvant": 4000,
+    "img": "images/ics-00356.webp",
+    "draft": false,
+    "ajout": "2027-01-01"
   }
 ]
